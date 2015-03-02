@@ -5,4 +5,4 @@ CORES is an acronym for COllaborative REFerence Specifications, whose main purpo
 Researchers and developers willing to evaluate specification miners can use one of the available reference specifications to assert the accuracy of their specification miners. Developers evaluating formal verification tools like model checkers may leverage reference formal specifications to benchmark different model checkers.
 
 * [CORES process](https://github.com/otmarjr/cores/wiki/Reference-Specification-Construction)
-* [Open JDK 6 process implementation files] (https://github.com/otmarjr/cores/tree/master/applications/JDK6)
+* [Open JDK 6 process implementation files] (https://github.com/otmarjr/cores/tree/master/specs/java6)
