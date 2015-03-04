@@ -4,7 +4,7 @@ CORES is an acronym for COllaborative REFerence Specifications, whose main purpo
 ## Audience
 Researchers and developers willing to evaluate specification miners can use one of the available reference specifications to assert the accuracy of their specification miners. Developers evaluating formal verification tools like model checkers may leverage reference formal specifications to benchmark different model checkers.
 
-## Reference Specification Collaborative Refinement Process
+## Collaborative Reference Specification  Process
 * [CORES process](https://github.com/otmarjr/cores/wiki/Reference-Specification-Construction)
 
 ## Currently available specs
